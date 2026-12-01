@@ -10,8 +10,8 @@
   "bugs": "https://github.com/EqualStreetNames/equalstreetnames/issues",
   "homepage": "https://github.com/EqualStreetNames/equalstreetnames#readme",
   "devDependencies": {
-    "@babel/core": "^7.29.7",
-    "@babel/preset-env": "^7.29.7",
+    "@babel/core": "^7.29.16",
+    "@babel/preset-env": "^7.29.14",
     "@eslint/css": "^1.4.0",
     "@eslint/js": "^10.0.1",
     "@parcel/transformer-image": "^2.16",
@@ -19,14 +19,14 @@
     "@parcel/transformer-typescript-tsc": "^2.16",
     "@turf/bbox": "^7.4.0",
     "commander": "^14.0.3",
-    "eslint": "^10.13.0",
+    "eslint": "^10.16.0",
     "events": "^3.3.0",
-    "globals": "^17.13.0",
+    "globals": "^17.14.0",
     "parcel": "^2.16",
-    "sass": "^1.107",
+    "sass": "^1.108",
     "shelljs": "^0.10.0",
     "typescript": "^6.0.3",
-    "typescript-eslint": "^8.72.1"
+    "typescript-eslint": "^8.74.0"
   },
   "dependencies": {
     "@fortawesome/fontawesome-free": "^5.15.4",
