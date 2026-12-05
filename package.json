@@ -30,11 +30,11 @@
   },
   "dependencies": {
     "@fortawesome/fontawesome-free": "^5.15.4",
-    "@maplibre/maplibre-gl-geocoder": "^1.9.4",
+    "@maplibre/maplibre-gl-geocoder": "^1.9.5",
     "@popperjs/core": "^2.11.8",
-    "bootstrap": "^5.3.8",
-    "chart.js": "^4.6.1",
-    "maplibre-gl": "^6.16.0"
+    "bootstrap": "^5.3.9",
+    "chart.js": "^4.6.2",
+    "maplibre-gl": "^6.20.0"
   },
   "scripts": {
     "eslint": "eslint src/",
